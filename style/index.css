@@ -30,7 +30,7 @@ header {
 }
 
 .header__nav a {
-  color: whitesmoke;
+  color: #2327ad;
   font-weight: bold;
 }
 
@@ -102,6 +102,7 @@ header {
 
   .header_nav-menuHamburger {
     display: block;
+    background: #5c60e5;
   }
 
   .header__banner {
