@@ -1,20 +1,17 @@
-* {
-  box-sizing: border-box;
-  text-decoration: none;
-  color: black;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: 'Poppins', sans-serif;
-  font-size: 20px;
-}
-
+/*******************Section header******************/
 header {
   width: 100vw;
   height: 45vh;
+}
+
+.header_nav-logo {
+  color: $color-text-header;
+  background-color: $color-backgd-nav;
+  border-bottom: 2px solid $color-border-nav;
+  width: 60px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 62% 38% 70% 30% / 30% 48% 52% 70%;
 }
 
 .header__nav {
@@ -23,11 +20,12 @@ header {
   display: flex;
   justify-content: space-between;
   width: 100%;
+  align-items: center;
 }
 
 .header__nav a {
-  color: #2327ad;
   font-weight: bold;
+  color: $color-text-header;
 }
 
 .header_nav-links ul {
@@ -42,8 +40,8 @@ header {
 
 .header__nav-item:hover,
 .header__nav-item:active {
-  border: 2px solid #2327ad;
-  background-color: whitesmoke;
+  background-color: $color-backgd-nav;
+  border-bottom: 2px solid $color-border-nav;
   width: auto;
   padding: 10px;
   border-radius: 25px;
@@ -78,10 +76,10 @@ header {
   justify-content: center;
   font-size: 35px;
   font-weight: bold;
-  color: #2327ad;
+  color: $color-text-header;
 }
 
-/******************************************/
+/******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
   .header__banner {
@@ -96,7 +94,7 @@ header {
   }
 }
 
-/******************************************/
+/*******************responsive version mobile***********************/
 /* Medium devices (mobile < 768px) */
 @media (max-width: 768px) {
   header {
@@ -137,7 +135,6 @@ header {
 
   .header_nav-menuHamburger {
     display: block;
-    background: #5c60e5;
   }
 
   .header__banner {

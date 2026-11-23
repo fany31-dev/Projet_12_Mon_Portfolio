@@ -1,0 +1,20 @@
+//HTML General//
+//-----------------
+
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+  color: $color-text;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family;
+  font-size: $size-text;
+}
+
+h2 {
+  padding: 15px 0px;
+}
