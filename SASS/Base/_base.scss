@@ -16,5 +16,22 @@ body {
 }
 
 h2 {
-  padding: 15px 0px;
+  font-size: $size-h2;
+  padding: 10px 20px;
 }
+
+/******************responsive version tablet************************/
+/* Medium devices (tablet> 1024px) */
+@media (max-width: 1024px) {
+  h2 {
+    font-size: $size-h2-m;
+  }
+}
+
+// /*******************responsive version mobile***********************/
+// /* Medium devices (mobile < 768px) */
+// @media (max-width: 368px) {
+//   h2 {
+//     font-size: $size-h2-s;
+//   }
+// }

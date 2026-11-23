@@ -10,13 +10,21 @@
 
 body {
   font-family: "Poppins", sans-serif;
-  font-size: 20px;
+  font-size: 18px;
 }
 
 h2 {
-  padding: 15px 0px;
+  font-size: 26px;
+  padding: 10px 20px;
 }
 
+/******************responsive version tablet************************/
+/* Medium devices (tablet> 1024px) */
+@media (max-width: 1024px) {
+  h2 {
+    font-size: 22px;
+  }
+}
 /********** Loader visible au début ***************/
 .loader-container {
   position: fixed;
@@ -48,12 +56,12 @@ h2 {
   display: flex;
   justify-content: center;
   align-items: center;
-  animation: morph 2s ease-in-out infinite, flip 4s ease-in-out infinite;
+  animation: morph 1s ease-in-out infinite, flip 4s ease-in-out infinite;
   box-shadow: 0 0 20px rgba(58, 101, 226, 0.25), 0 0 60px rgba(58, 101, 226, 0.15);
 }
 
 .loader-logo span {
-  font-size: 5rem;
+  font-size: 70px;
   font-weight: 700;
   color: #1b2a52;
   letter-spacing: 3px;
@@ -100,73 +108,104 @@ h2 {
 /**************************section about*******************/
 #about {
   display: flex;
+  flex-direction: column;
+  gap: 15px;
   background-color: #e6f0ff;
-  margin: 40px;
+  margin: 30px;
   padding: 20px;
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
 .about__me p {
-  width: 100%;
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 400;
+}
+
+.presentation {
+  width: 78%;
+  padding: 0 30px 10px 20px;
+}
+
+.evolution {
+  width: 100%;
+  padding: 20px;
 }
 
 .big-space {
   display: block;
-  height: 25px;
+  height: 15px;
 }
 
 .about__picture {
-  height: 350px;
+  height: 300px;
   border-radius: 50%;
   object-fit: cover;
   padding: 20px;
+  margin: 20px;
+  position: absolute;
+  right: 30px;
+  top: 400px;
+}
+
+.about_version-mobile {
+  display: none;
 }
 
 /******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
-  .about__me p {
-    width: 100%;
-    font-size: 22px;
-    font-weight: 300;
+  .presentation {
+    width: 70%;
+    padding: 0 30px 10px 20px;
   }
   .big-space {
-    height: 15px;
+    height: 10px;
   }
   .about__picture {
-    position: absolute;
-    top: 100px;
-    right: 20px;
-    height: 160px;
+    height: 220px;
+    right: 30px;
   }
 }
 /*******************responsive version mobile***********************/
 /* Medium devices (mobile < 768px) */
 @media (max-width: 768px) {
-  /************section about **************/
+  .about__me p {
+    display: none;
+    font-size: 20px;
+  }
   .about__picture {
     position: absolute;
-    top: 150px;
-    right: 10px;
-    height: 180px;
+    top: 100px;
+    right: -30px;
+    height: 140px;
+  }
+  .presentation,
+  .evolution {
+    display: none;
+  }
+  .about_version-mobile {
+    display: block;
+    font-size: 20px;
+    padding: 0;
   }
 }
 /*******************responsive version mobile***********************/
 /* Medium devices (mobile < 375px) */
 @media (max-width: 375px) {
-  /************section about **************/
   .about__picture {
-    right: -5px;
-    height: 140px;
+    right: -28px;
+    height: 130px;
+    top: 120px;
+  }
+  .about_version-mobile {
+    font-size: 18px;
   }
 }
 /*******************Section header******************/
 header {
   width: 100vw;
-  height: 45vh;
+  height: 40vh;
 }
 
 .header_nav-logo {
@@ -177,8 +216,28 @@ header {
   padding: 10px;
   text-align: center;
   border-radius: 62% 38% 70% 30%/30% 48% 52% 70%;
+  animation: morph 2s ease-in-out infinite, flip 10s ease-in-out infinite;
 }
 
+@keyframes morph {
+  0% {
+    border-radius: 62% 38% 70% 30%/30% 48% 52% 70%;
+  }
+  50% {
+    border-radius: 30% 70% 42% 58%/55% 35% 65% 45%;
+  }
+  100% {
+    border-radius: 62% 38% 70% 30%/30% 48% 52% 70%;
+  }
+}
+@keyframes flip {
+  0%, 100% {
+    transform: rotateY(0deg);
+  }
+  50% {
+    transform: rotateY(180deg);
+  }
+}
 .header__nav {
   position: absolute;
   padding: 30px;
@@ -189,6 +248,7 @@ header {
 }
 
 .header__nav a {
+  font-size: 18px;
   font-weight: bold;
   color: #1b2a52;
 }
@@ -222,7 +282,7 @@ header {
 
 .header__banner {
   width: 100%;
-  height: 45vh;
+  height: 40vh;
   overflow: hidden;
   object-fit: cover;
 }
@@ -239,7 +299,7 @@ header {
 .header__banner-p {
   display: flex;
   justify-content: center;
-  font-size: 35px;
+  font-size: 36px;
   font-weight: bold;
   color: #1b2a52;
 }
@@ -251,11 +311,11 @@ header {
     height: 40vh;
   }
   .header__nav a {
-    font-size: 15px;
+    font-size: 17px;
   }
   .header__banner-title,
   .header__banner-p {
-    font-size: 25px;
+    font-size: 28px;
   }
 }
 /*******************responsive version mobile***********************/
@@ -303,10 +363,10 @@ header {
   .header__banner-text {
     top: 30px;
     left: 20px;
-    width: 50%;
+    width: 65%;
   }
   .header__banner-p {
-    font-size: 15px;
+    font-size: 18px;
     justify-content: flex-start;
     position: absolute;
     top: 40px;

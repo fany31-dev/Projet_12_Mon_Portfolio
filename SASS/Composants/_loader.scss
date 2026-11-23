@@ -32,7 +32,7 @@
   align-items: center;
 
   animation:
-    morph 2s ease-in-out infinite,
+    morph 1s ease-in-out infinite,
     flip 4s ease-in-out infinite;
 
   box-shadow:
@@ -41,7 +41,7 @@
 }
 
 .loader-logo span {
-  font-size: 5rem;
+  font-size: $size-logo-loader;
   font-weight: 700;
   color: $color-text-header;
   letter-spacing: 3px;
