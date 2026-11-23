@@ -7,14 +7,14 @@
   justify-content: center;
   align-items: center;
   z-index: 9999;
-  animation: hideLoader 4s forwards;
+  animation: hideLoader 5s forwards;
 }
 
 /* Le site est invisible au début */
 .page-content {
   opacity: 0;
-  animation: showContent 4s forwards;
-  animation-delay: 4s;
+  animation: showContent 5s forwards;
+  animation-delay: 2s;
 }
 
 /************ Loader ************/
@@ -32,8 +32,8 @@
   align-items: center;
 
   animation:
-    pulse 3s ease-in-out infinite,
-    flip 3s ease-in-out infinite;
+    morph 2s ease-in-out infinite,
+    flip 4s ease-in-out infinite;
 
   box-shadow:
     0 0 20px rgba(58, 101, 226, 0.25),
