@@ -52,7 +52,7 @@ header {
   position: absolute;
   right: 30px;
   top: 30px;
-  width: 30px;
+  width: 40px;
 }
 
 .header__banner {
@@ -99,16 +99,18 @@ header {
 @media (max-width: 768px) {
   header {
     width: 100vw;
-    height: 35vh;
+    height: 30vh;
     padding: 0;
+  }
+
+  .header_nav-logo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
   }
 
   .header__nav {
     padding: 0px;
-  }
-
-  .header_nav-logo {
-    display: none;
   }
 
   .header_nav-links {
@@ -116,7 +118,7 @@ header {
     left: 0;
     position: absolute;
     width: 100%;
-    height: 35vh;
+    height: 30vh;
     margin-left: -100%;
     transition: all 0.5s ease;
   }
@@ -129,8 +131,8 @@ header {
   .header_nav-links ul {
     display: flex;
     flex-direction: column;
-    gap: 45px;
-    margin-top: 75px;
+    gap: 28px;
+    margin-top: 68px;
   }
 
   .header_nav-menuHamburger {
@@ -139,7 +141,7 @@ header {
 
   .header__banner {
     width: 100%;
-    height: 35vh;
+    height: 30vh;
   }
 
   .header__banner-text {
@@ -148,10 +150,15 @@ header {
     width: 50%;
   }
 
-  .header__banner-title,
   .header__banner-p {
     font-size: 15px;
     justify-content: flex-start;
+    position: absolute;
+    top: 40px;
+  }
+
+  .header__banner-title {
+    display: none;
   }
 
   .invisible {

@@ -15,37 +15,48 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style/index.css" />
+    <link rel="stylesheet" href="assets/CSS/main-style.css" />
   </head>
   <body class="background-color">
-    <header class="header">
-      <nav class="header__nav" aria-label="Navigation principale">
-        <a class="header_nav-logo" href="#">Mon Portfolio</a>
-        <div class="header_nav-links">
-          <ul>
-            <li><a class="header__nav-item" href="#about">Mon parcours</a></li>
-            <li><a class="header__nav-item" href="#projets">Mes projets</a></li>
-            <li>
-              <a class="header__nav-item" href="#contact">Contactez-moi</a>
-            </li>
-          </ul>
-        </div>
-        <img
-          class="header_nav-menuHamburger"
-          src="./assets/Images/menu_hamburger.webp"
-          alt="menu hamburger"
-        />
-      </nav>
-      <img
-        class="header__banner"
-        src="./assets//Images/banniere_pc_foret.webp"
-        alt="banniere representant un ordinateur dans un paysage foret inspiration manga"
-      />
-      <div class="header__banner-text">
-        <h1 class="header__banner-title">Stéphanie RAMBEAULT</h1>
-        <p class="header__banner-p">Intégratrice & développeuse web junior</p>
+    <div class="loader-container">
+      <div class="loader-logo">
+        <span>SR</span>
       </div>
-    </header>
+    </div>
+    <div class="page-content">
+      <header class="header">
+        <nav class="header__nav" aria-label="Navigation principale">
+          <a class="header_nav-logo" href="#">SR</a>
+          <div class="header_nav-links">
+            <ul>
+              <li>
+                <a class="header__nav-item" href="#about">Mon parcours</a>
+              </li>
+              <li>
+                <a class="header__nav-item" href="#projets">Mes projets</a>
+              </li>
+              <li>
+                <a class="header__nav-item" href="#contact">Contactez-moi</a>
+              </li>
+            </ul>
+          </div>
+          <img
+            class="header_nav-menuHamburger"
+            src="./assets/Images/menu-hamburger.webp"
+            alt="menu hamburger"
+          />
+        </nav>
+        <img
+          class="header__banner"
+          src="./assets/Images/image-banniere.webp"
+          alt="onde de couleurs pastel dans les teintes roses et violets"
+        />
+        <div class="header__banner-text">
+          <h1 class="header__banner-title">Stéphanie RAMBEAULT</h1>
+          <p class="header__banner-p">Intégratrice & développeuse web junior</p>
+        </div>
+      </header>
+    </div>
   </body>
   <script src="./index.js"></script>
 </html>
