@@ -121,16 +121,17 @@ h2 {
 .about__me p {
   font-size: 22px;
   font-weight: 400;
+  text-align: justify;
 }
 
 .presentation {
   width: 78%;
-  padding: 0 20px 10px 10px;
+  padding: 0 30px 10px 20px;
 }
 
 .evolution {
   width: 100%;
-  padding: 10px;
+  padding: 20px;
 }
 
 .big-space {
@@ -159,6 +160,7 @@ h2 {
   .presentation {
     width: 70%;
     padding: 0 30px 10px 20px;
+    text-align: justify;
   }
   .big-space {
     height: 10px;
@@ -188,7 +190,8 @@ h2 {
   .about_version-mobile {
     display: block;
     font-size: 20px;
-    padding: 0;
+    padding: 0 20px;
+    text-align: justify;
   }
 }
 /*******************responsive version mobile***********************/
@@ -234,7 +237,7 @@ h2 {
   border-radius: 15px;
   text-align: center;
   align-items: center;
-  padding: 5px;
+  padding: 8px;
   gap: 2px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
@@ -243,6 +246,7 @@ h2 {
   width: 100px;
   height: 80px;
   border-radius: 15px;
+  padding: 3px;
 }
 
 /*******************Section header******************/

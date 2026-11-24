@@ -13,16 +13,17 @@
 .about__me p {
   font-size: $size-about-p;
   font-weight: 400;
+  text-align: justify;
 }
 
 .presentation {
   width: 78%;
-  padding: 0 20px 10px 10px;
+  padding: 0 30px 10px 20px;
 }
 
 .evolution {
   width: 100%;
-  padding: 10px;
+  padding: 20px;
 }
 
 .big-space {
@@ -50,6 +51,7 @@
   .presentation {
     width: 70%;
     padding: 0 30px 10px 20px;
+    text-align: justify;
   }
   .big-space {
     height: 10px;
@@ -80,7 +82,8 @@
   .about_version-mobile {
     display: block;
     font-size: $size-about-p-m;
-    padding: 0;
+    padding: 0 20px;
+    text-align: justify;
   }
 }
 
