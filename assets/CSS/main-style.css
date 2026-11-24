@@ -11,6 +11,7 @@
 body {
   font-family: "Poppins", sans-serif;
   font-size: 18px;
+  background-color: rgb(243, 240, 240);
 }
 
 h2 {
@@ -110,9 +111,9 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 15px;
-  background-color: #e6f0ff;
+  background-color: #dfe6f3;
   margin: 30px;
-  padding: 20px;
+  padding: 10px;
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
@@ -124,12 +125,12 @@ h2 {
 
 .presentation {
   width: 78%;
-  padding: 0 30px 10px 20px;
+  padding: 0 20px 10px 10px;
 }
 
 .evolution {
   width: 100%;
-  padding: 20px;
+  padding: 10px;
 }
 
 .big-space {
@@ -163,7 +164,7 @@ h2 {
     height: 10px;
   }
   .about__picture {
-    height: 220px;
+    height: 250px;
     right: 30px;
   }
 }
@@ -202,6 +203,48 @@ h2 {
     font-size: 18px;
   }
 }
+/**************************section competences*******************/
+#competences {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #dfe6f3;
+  margin: 30px;
+  padding: 20px;
+  border-radius: 25px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.competences_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  justify-content: center;
+  gap: 5px;
+  padding: 0 10px;
+}
+
+.competences_cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid #748bf1;
+  background-color: rgba(241, 234, 234, 0.856);
+  border-radius: 15px;
+  text-align: center;
+  align-items: center;
+  padding: 5px;
+  gap: 2px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.competences_cards img {
+  width: 100px;
+  height: 80px;
+  border-radius: 15px;
+}
+
 /*******************Section header******************/
 header {
   width: 100vw;

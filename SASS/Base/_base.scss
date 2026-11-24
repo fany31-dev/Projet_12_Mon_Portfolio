@@ -13,6 +13,7 @@
 body {
   font-family: $font-family;
   font-size: $size-text;
+  background-color: $color-background-main;
 }
 
 h2 {
@@ -27,11 +28,3 @@ h2 {
     font-size: $size-h2-m;
   }
 }
-
-// /*******************responsive version mobile***********************/
-// /* Medium devices (mobile < 768px) */
-// @media (max-width: 368px) {
-//   h2 {
-//     font-size: $size-h2-s;
-//   }
-// }

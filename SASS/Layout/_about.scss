@@ -3,9 +3,9 @@
   display: flex;
   flex-direction: column;
   gap: 15px;
-  background-color: $color-background-about;
+  background-color: $color-background-section;
   margin: 30px;
-  padding: 20px;
+  padding: 10px;
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
@@ -17,12 +17,12 @@
 
 .presentation {
   width: 78%;
-  padding: 0 30px 10px 20px;
+  padding: 0 20px 10px 10px;
 }
 
 .evolution {
   width: 100%;
-  padding: 20px;
+  padding: 10px;
 }
 
 .big-space {
@@ -55,7 +55,7 @@
     height: 10px;
   }
   .about__picture {
-    height: 220px;
+    height: 250px;
     right: 30px;
   }
 }
