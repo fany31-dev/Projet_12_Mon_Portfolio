@@ -1,5 +1,5 @@
 /**************************section competences*******************/
-#competences {
+#skills {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -10,14 +10,15 @@
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
-.competences_container {
+.skills_container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   justify-content: center;
   gap: 5px;
   padding: 0 10px;
 }
-.competences_cards {
+
+.skills_cards {
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
@@ -33,7 +34,7 @@
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
-.competences_cards img {
+.skills_cards img {
   width: 100px;
   height: 80px;
   border-radius: 15px;

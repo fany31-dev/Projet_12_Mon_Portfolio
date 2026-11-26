@@ -1,31 +1,47 @@
 // variables
 // -----------------------------
+
+// Color
+// -----------------------------
+/***** Base *****/
 $color-text: black;
 $color-text-header: #1b2a52;
 
+$color-background-main: rgb(243, 240, 240);
+$color-background-section: #dfe6f3;
+
+/***** loader *****/
+$color-background-loader: black;
+$color-border-loader: #6c63ff;
+
+/*******logo******/
+$color-text: rgb(104, 128, 238);
+$color-border-logo: rgb(58, 101, 226);
+$color-background-logo: rgb(104, 128, 238);
+
+/******navigation ****/
 $color-nav-hoover: #421fdd;
 $color-nav-active: #7a26f052;
 $color-border-nav: #7a5ba6;
-$color-border-logo: rgb(58, 101, 226);
-$color-border-btn: #7a5ba6;
-$color-border-card: #748bf1;
+$color-backgd-nav: rgb(136, 155, 236);
 
+/******btn********/
+$color-border-btn: #7a5ba6;
 $color-btn-hoover: #421fdd;
 
-$color-background-main: rgb(243, 240, 240);
-$color-background-loader: rgba(0, 0, 0, 0.925);
-$color-background-logo: rgb(104, 128, 238);
-$color-backgd-nav: rgb(136, 155, 236);
-$color-background-section: #dfe6f3;
+/******card******/
+$color-border-card: #748bf1;
 $color-background-card: rgba(241, 234, 234, 0.856);
 
-// //----------------------
+/********footer******/
+$color-background-footer: #b1acb7;
 
+//----------------------
 // Style Police
 //----------------------
 $font-family: 'Poppins', sans-serif;
-//----------------------
 
+//----------------------
 // Taille Police
 //----------------------
 
