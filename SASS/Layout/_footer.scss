@@ -1,0 +1,138 @@
+.footer {
+  height: 400px;
+  background-color: $color-background-footer;
+  margin: 20px;
+  padding: 10px;
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.footer__quote {
+  font-style: italic;
+  font-size: $size-text-l;
+  color: $color-text-footer;
+  margin: 15px;
+  text-align: center;
+}
+.footer__hook {
+  font-size: $size-text-l;
+  color: $color-text-footer;
+  text-align: center;
+}
+
+.footer__cta {
+  font-size: $size-text-l;
+  color: $color-text-orange;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.footer__socials {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
+}
+
+.footer__socials a {
+  transition: transform 0.2s ease;
+}
+
+.footer__socials a:hover {
+  transform: translateY(-10px);
+}
+
+.footer__socials img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.footer__separator {
+  border: 1px solid $color-text-orange;
+  width: 120px;
+  margin: 5px;
+}
+.footer__copyright {
+  color: $color-text-footer;
+  font-size: $size-text;
+}
+
+/******************responsive version tablet************************/
+/* Medium devices (tablet> 768px) */
+@media (max-width: 768px) {
+  .footer {
+    margin: 20px;
+  }
+  .footer__content {
+    gap: 8px;
+  }
+
+  .footer__quote {
+    font-size: $size-text-m;
+  }
+
+  .footer__hook {
+    font-size: $size-text;
+    margin: 15px;
+  }
+
+  .footer__cta {
+    font-size: $size-text;
+    margin-bottom: 20px;
+  }
+  .footer__socials {
+    margin: 10px;
+  }
+  .footer__socials img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer__copyright {
+    margin-top: 15px;
+    font-size: $size-text-m;
+  }
+  .mobil-space {
+    display: block;
+    height: 10px;
+  }
+}
+
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 468px) */
+@media (max-width: 468px) {
+  .footer {
+    margin: 10px;
+  }
+
+  .footer__quote {
+    font-size: $size-text-s;
+  }
+
+  .footer__hook {
+    font-size: $size-text-s;
+  }
+
+  .footer__cta {
+    font-size: $size-text-s;
+    margin-bottom: 15px;
+  }
+
+  .footer__socials img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer__copyright {
+    font-size: $size-text-xs;
+  }
+}

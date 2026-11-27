@@ -4,8 +4,8 @@
   flex-direction: column;
   gap: 15px;
   background-color: $color-background-section;
-  margin: 30px;
-  padding: 10px;
+  margin: 50px;
+  padding: 20px;
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
@@ -76,14 +76,21 @@
 /*******************responsive version mobile***********************/
 /* Medium devices (mobile < 768px) */
 @media (max-width: 768px) {
+  #about {
+    margin: 35px;
+  }
   .presentation {
     display: flex;
     flex-direction: column-reverse;
   }
 }
+
 /*******************responsive version mobile***********************/
 /* Medium devices (mobile < 468px) */
 @media (max-width: 468px) {
+  #about {
+    margin: 20px;
+  }
   .presentation {
     display: flex;
     flex-direction: column-reverse;
@@ -91,5 +98,20 @@
   #about p {
     text-align: start;
     padding: 10px 20px 10px 20px;
+  }
+}
+
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 375px) */
+@media screen and (max-width: 375px) {
+  #about {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+    margin: 20px;
+  }
+  .presentation {
+    display: flex;
+    flex-direction: column;
   }
 }

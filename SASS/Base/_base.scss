@@ -8,6 +8,7 @@
   list-style: none;
   margin: 0;
   padding: 0;
+  max-width: 1660px;
 }
 
 body {
@@ -18,7 +19,7 @@ body {
 
 h2 {
   font-size: $size-h2;
-  padding: 10px 20px;
+  padding: 10px;
   color: $color-text-secondary;
 }
 
