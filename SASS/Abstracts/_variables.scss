@@ -4,37 +4,39 @@
 // Color
 // -----------------------------
 /***** Base *****/
-$color-text: black;
-$color-text-header: #1b2a52;
+$color-text-primary: #1a1a2e;
+$color-text-secondary: #1b2a52;
+$color-text-tertiary: #f0f4ff;
+$color-text-orange: rgb(167, 113, 13);
 
-$color-background-main: rgb(243, 240, 240);
-$color-background-section: #dfe6f3;
+$color-background-main: #ffffff;
+$color-background-section: #cfd8f3;
 
 /***** loader *****/
-$color-background-loader: black;
-$color-border-loader: #6c63ff;
+$color-background-loader: #070711;
+$color-border-loader: #4139d8;
 
 /*******logo******/
-$color-text: rgb(104, 128, 238);
 $color-border-logo: rgb(58, 101, 226);
 $color-background-logo: rgb(104, 128, 238);
 
 /******navigation ****/
-$color-nav-hoover: #421fdd;
+$color-nav-hover: rgb(233, 237, 243);
 $color-nav-active: #7a26f052;
 $color-border-nav: #7a5ba6;
 $color-backgd-nav: rgb(136, 155, 236);
 
 /******btn********/
 $color-border-btn: #7a5ba6;
-$color-btn-hoover: #421fdd;
+$color-btn-hover: #421fdd;
 
 /******card******/
 $color-border-card: #748bf1;
 $color-background-card: rgba(241, 234, 234, 0.856);
 
 /********footer******/
-$color-background-footer: #b1acb7;
+$color-background-footer: #0c0920;
+$color-text-footer: #eef2f7;
 
 //----------------------
 // Style Police
@@ -46,7 +48,9 @@ $font-family: 'Poppins', sans-serif;
 //----------------------
 
 // Logo - loader
-$size-logo-loader: 70px;
+$size-logo-loader: 26px;
+$size-logo-loader-m: 22px;
+$size-logo-loader-s: 16px;
 
 // Titres
 $size-h2: 26px;
@@ -64,12 +68,14 @@ $size-banner-p-m: 28px;
 $size-banner-p-s: 18px;
 
 // Texte courant
+$size-text-xl: 24px;
+$size-text-l: 22px;
 $size-text: 18px;
 $size-text-m: 16px;
 $size-text-s: 14px;
 
 // About
-$size-about-p: 22px;
+$size-about-p: 24px;
 $size-about-p-m: 20px;
 $size-about-p-s: 18px;
 

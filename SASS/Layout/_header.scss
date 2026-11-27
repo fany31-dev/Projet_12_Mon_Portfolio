@@ -5,10 +5,10 @@ header {
 }
 
 .header_nav-logo {
-  color: $color-text-header;
+  color: $color-text-secondary;
   background-color: $color-backgd-nav;
   border-bottom: 2px solid $color-border-nav;
-  width: 60px;
+  width: 80px;
   padding: 10px;
   text-align: center;
   border-radius: 62% 38% 70% 30% / 30% 48% 52% 70%;
@@ -51,9 +51,9 @@ header {
 }
 
 .header__nav a {
-  font-size: $size-nav;
+  font-size: $size-nav-m;
   font-weight: bold;
-  color: $color-text-header;
+  color: $color-text-secondary;
 }
 
 .header_nav-links ul {
@@ -68,11 +68,12 @@ header {
 
 .header__nav-item:hover,
 .header__nav-item:active {
-  background-color: $color-backgd-nav;
+  background-color: $color-nav-hover;
   border-bottom: 2px solid $color-border-nav;
   width: auto;
   padding: 10px;
   border-radius: 25px;
+  color: $color-text-orange;
 }
 
 .header_nav-menuHamburger {
@@ -92,7 +93,7 @@ header {
 
 .header__banner-text {
   position: absolute;
-  top: 150px;
+  top: 130px;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -104,18 +105,20 @@ header {
   justify-content: center;
   font-size: $size-banner-p-l;
   font-weight: bold;
-  color: $color-text-header;
+  color: $color-text-primary;
 }
 
 /******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
+  header {
+    height: 35vh;
+  }
+
   .header__banner {
-    height: 40vh;
+    height: 35vh;
   }
-  .header__nav a {
-    font-size: $size-nav-m;
-  }
+
   .header__banner-title,
   .header__banner-p {
     font-size: $size-banner-p-m;
@@ -160,7 +163,7 @@ header {
     display: flex;
     flex-direction: column;
     gap: 28px;
-    margin-top: 68px;
+    margin-top: 70px;
   }
 
   .header_nav-menuHamburger {

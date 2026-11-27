@@ -4,7 +4,7 @@
 * {
   box-sizing: border-box;
   text-decoration: none;
-  color: $color-text;
+  color: $color-text-primary;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -19,12 +19,14 @@ body {
 h2 {
   font-size: $size-h2;
   padding: 10px 20px;
+  color: $color-text-secondary;
 }
 
 /******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
   h2 {
+    padding: 10px 20px;
     font-size: $size-h2-m;
   }
 }

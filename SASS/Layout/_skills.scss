@@ -15,7 +15,7 @@
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   justify-content: center;
   gap: 5px;
-  padding: 0 10px;
+  padding: 0 20px;
 }
 
 .skills_cards {
@@ -23,7 +23,7 @@
   flex-direction: column;
   justify-content: space-evenly;
   font-size: $size-card;
-  font-weight: 600;
+  font-weight: 500;
   border: 1px solid $color-border-card;
   background-color: $color-background-card;
   border-radius: 15px;
@@ -32,11 +32,12 @@
   padding: 8px;
   gap: 2px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  height: 150px;
 }
 
 .skills_cards img {
   width: 100px;
-  height: 80px;
+  height: 90px;
   border-radius: 15px;
   padding: 3px;
 }
