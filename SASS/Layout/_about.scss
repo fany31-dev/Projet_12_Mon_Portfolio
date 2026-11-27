@@ -81,3 +81,15 @@
     flex-direction: column-reverse;
   }
 }
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 468px) */
+@media (max-width: 468px) {
+  .presentation {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  #about p {
+    text-align: start;
+    padding: 10px 20px 10px 20px;
+  }
+}
