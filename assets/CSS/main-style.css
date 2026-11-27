@@ -316,6 +316,22 @@ h2 {
   object-fit: cover;
 }
 
+.footer_btn-cv {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #6c63ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-cv:hover {
+  background-color: #ff6f61;
+  transform: translateY(-3px);
+}
+
 .footer__separator {
   border: 1px solid rgb(167, 113, 13);
   width: 120px;
