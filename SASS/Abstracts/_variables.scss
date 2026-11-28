@@ -34,6 +34,10 @@ $color-btn-hover: #421fdd;
 $color-border-card: #748bf1;
 $color-background-card: rgba(241, 234, 234, 0.856);
 
+/******projects******/
+$color-border-projects-content: #97400e;
+$color-background-projects-content: #e7a262;
+
 /********footer******/
 $color-background-footer: #0c0920;
 $color-text-footer: #eef2f7;
@@ -56,6 +60,10 @@ $size-logo-loader-s: 16px;
 $size-h2: 26px;
 $size-h2-m: 22px;
 $size-h2-s: 18px;
+
+$size-h3: 18px;
+$size-h3-m: 16px;
+$size-h3-s: 14px;
 
 // Navigation
 $size-nav: 18px;
@@ -80,5 +88,5 @@ $size-about-p: 22px;
 $size-about-p-m: 20px;
 $size-about-p-s: 18px;
 
-// Card Competences
-$size-card: 10px;
+// Card Skills
+$size-card: 11px;

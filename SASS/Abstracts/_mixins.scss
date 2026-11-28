@@ -1,0 +1,8 @@
+@mixin projects-style-pills {
+  padding: 5px 10px;
+  border: 2px solid $color-border-projects-content;
+  background-color: $color-background-projects-content;
+  border-radius: 50px;
+  font-weight: 600;
+  width: fit-content;
+}

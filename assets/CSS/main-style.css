@@ -5,6 +5,7 @@
 /******navigation ****/
 /******btn********/
 /******card******/
+/******projects******/
 /********footer******/
 * {
   box-sizing: border-box;
@@ -14,6 +15,7 @@
   margin: 0;
   padding: 0;
   max-width: 1660px;
+  cursor: pointer;
 }
 
 body {
@@ -316,22 +318,6 @@ h2 {
   object-fit: cover;
 }
 
-.footer_btn-cv {
-  display: inline-block;
-  padding: 12px 24px;
-  background-color: #6c63ff;
-  color: white;
-  text-decoration: none;
-  border-radius: 30px;
-  font-weight: 600;
-  transition: all 0.3s ease;
-}
-
-.btn-cv:hover {
-  background-color: #ff6f61;
-  transform: translateY(-3px);
-}
-
 .footer__separator {
   border: 1px solid rgb(167, 113, 13);
   width: 120px;
@@ -578,6 +564,144 @@ header {
     display: none;
   }
 }
+/**************************section projets*******************/
+#projects {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #cfd8f3;
+  margin: 50px;
+  padding: 20px;
+  border-radius: 25px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.projects_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 20px;
+}
+
+/*******cards********************/
+.projects_card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border: 2px solid #748bf1;
+  background-color: rgba(241, 234, 234, 0.856);
+  transition: all 0.5s ease;
+}
+
+.projects_card:hover {
+  transform: translateY(15px);
+}
+
+.project_card-image {
+  width: 99%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.project_card:hover img {
+  transform: scale(1.15);
+}
+
+.projects_card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/****************tags***********/
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: 0.6s ease;
+}
+
+.projects_card:hover .tags {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tags span {
+  padding: 5px 10px;
+  border: 2px solid #97400e;
+  background-color: #e7a262;
+  border-radius: 50px;
+  font-weight: 600;
+  width: fit-content;
+  font-size: 14px;
+}
+
+/**************content*************/
+.projects_content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 0;
+  padding: 10px;
+  margin: 10px;
+  gap: 8px;
+  border-radius: 25px;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: 0.6s ease;
+}
+
+.projects_card:hover img {
+  opacity: 0.18;
+  transform: translateY(0);
+}
+
+.projects_card:hover .projects_content {
+  opacity: 1.8;
+  transform: translateY(0);
+}
+
+.projects_content h3 {
+  font-size: 18px;
+}
+
+.projects_content-btnPills {
+  font-size: 18px;
+  padding: 5px 10px;
+  border: 2px solid #97400e;
+  background-color: #e7a262;
+  border-radius: 50px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/*******************************************************************/
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 768px) */
+@media (max-width: 768px) {
+  #projects {
+    margin: 20px;
+  }
+}
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 468px) */
+@media (max-width: 468px) {
+  #projects {
+    margin: 20px;
+  }
+}
 /**************************section competences*******************/
 #skills {
   display: flex;
@@ -605,20 +729,30 @@ header {
   text-align: center;
   align-items: center;
   justify-content: space-between;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   border: 1px solid #748bf1;
   background-color: rgba(241, 234, 234, 0.856);
   border-radius: 15px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
   padding: 8px;
+  transition: transform 0.6s ease;
 }
 
 .skills_cards img {
-  width: 110px;
-  height: 105px;
+  width: 115px;
+  height: 100px;
   border-radius: 15px;
   padding: 5px;
+}
+
+.skills_cards:hover {
+  transform: scale(1.2);
+}
+
+.skills_cards:hover p,
+.skills_cards:hover img {
+  transform: scale(1.15);
 }
 
 /******************responsive version tablet************************/
