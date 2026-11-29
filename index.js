@@ -113,5 +113,6 @@ function displayError(message) {
 
   setTimeout(() => {
     errorMessage.remove();
-  }, 5000);
+    form.reset();
+  }, 2000);
 }
