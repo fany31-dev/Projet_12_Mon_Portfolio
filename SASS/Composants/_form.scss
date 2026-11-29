@@ -1,0 +1,105 @@
+/**************formulaire*******************/
+.footer__contact {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  margin-top: 10px;
+  flex-wrap: wrap; /* Permet le passage à la ligne sur mobile */
+  position: relative;
+}
+
+.footer__form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 350px;
+  padding: 10px;
+}
+
+.footer__form input,
+.footer__form textarea {
+  padding: 10px;
+  border: 1px solid $color-border-btn-footer;
+  border-radius: 10px;
+  color: $color-text-secondary;
+  font-size: $size-text;
+}
+
+.footer__form button {
+  padding: 10px;
+  background-color: #333;
+  color: $color-text-footer;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: $size-text-m;
+}
+
+.footer__form button:disabled {
+  color: $color-text-orange;
+  font-weight: bold;
+  font-size: $size-text-m;
+}
+
+.footer__contact-successMessage,
+.footer__contact-errorMessage {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(12, 45, 192);
+  border-radius: 15px;
+  background: $color-background-section;
+  padding: 20px;
+  text-align: center;
+  align-items: center;
+  gap: 20px;
+  max-width: 360px;
+}
+
+.footer__contact-successMessage p {
+  color: $color-text-secondary;
+  font-size: $size-text-m;
+  font-weight: 600;
+}
+
+.footer__contact-errorMessage p {
+  color: red;
+  font-size: $size-text-m;
+  font-weight: 600;
+}
+
+.footer__contact-successMessage button {
+  @include style-pills;
+}
+
+/******************responsive version desktop************************/
+/* Medium devices (tablet> 1024px) */
+@media (max-width: 1024px) {
+  .footer__contact {
+    gap: 60px;
+  }
+}
+
+/******************responsive version tablet************************/
+/* Medium devices (tablet> 768px) */
+@media (max-width: 768px) {
+  .footer__contact {
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .footer__contact-successMessage p {
+    font-size: $size-text-m;
+  }
+}
+
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 468px) */
+@media (max-width: 468px) {
+  .footer__contact {
+    gap: 25px;
+  }
+
+  .footer__form {
+    min-width: 300px;
+  }
+}
