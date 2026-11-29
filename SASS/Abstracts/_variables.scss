@@ -1,46 +1,38 @@
 // variables
 // -----------------------------
 
-// Color
+// Colors
 // -----------------------------
-/***** Base *****/
+/***** Base - text *****/
 $color-text-primary: #1a1a2e;
 $color-text-secondary: #1b2a52;
 $color-text-tertiary: #f0f4ff;
 $color-text-orange: rgb(167, 113, 13);
+$color-text-footer: white;
 
+/*******Backgrounds********/
 $color-background-main: #ffffff;
 $color-background-section: #cfd8f3;
-
-/***** loader *****/
 $color-background-loader: #070711;
-$color-border-loader: #4139d8;
-
-/*******logo******/
-$color-border-logo: rgb(58, 101, 226);
 $color-background-logo: rgb(104, 128, 238);
+$color-backgd-nav: rgb(136, 155, 236);
+$color-background-card: rgba(241, 234, 234, 0.856);
+$color-background-projects-content: #e7a262;
+$color-background-footer: #0c0920;
+$color-background-btn-footer: #333;
 
-/******navigation ****/
+/***** Borders *****/
+$color-border-loader: #4139d8;
+$color-border-logo: rgb(58, 101, 226);
+$color-border-nav: #7a5ba6;
+$color-border-card: #748bf1;
+$color-border-projects-content: #97400e;
+$color-border-btn-footer: #ccc;
+
+/******States ****/
 $color-nav-hover: rgb(233, 237, 243);
 $color-nav-active: #7a26f052;
-$color-border-nav: #7a5ba6;
-$color-backgd-nav: rgb(136, 155, 236);
-
-/******btn********/
-$color-border-btn: #7a5ba6;
 $color-btn-hover: #421fdd;
-
-/******card******/
-$color-border-card: #748bf1;
-$color-background-card: rgba(241, 234, 234, 0.856);
-
-/******projects******/
-$color-border-projects-content: #97400e;
-$color-background-projects-content: #e7a262;
-
-/********footer******/
-$color-background-footer: #0c0920;
-$color-text-footer: #eef2f7;
 
 //----------------------
 // Style Police
