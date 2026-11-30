@@ -29,6 +29,10 @@ h3 {
   padding: 10px;
   color: $color-text-secondary;
 }
+
+button {
+  font-family: $font-family;
+}
 /******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
