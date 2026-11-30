@@ -24,11 +24,20 @@ h2 {
   color: $color-text-secondary;
 }
 
+h3 {
+  font-size: $size-h3;
+  padding: 10px;
+  color: $color-text-secondary;
+}
 /******************responsive version tablet************************/
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
   h2 {
     padding: 10px 20px;
     font-size: $size-h2-m;
+  }
+  h3 {
+    padding: 0;
+    font-size: $size-h3-m;
   }
 }

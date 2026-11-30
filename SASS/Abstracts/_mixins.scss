@@ -1,6 +1,16 @@
-@mixin style-pills {
-  padding: 5px 10px;
-  border: 2px solid $color-border-projects-content;
+@mixin skills-pills {
+  min-width: 130px;
+  padding: 6px 13px;
+  border: 1px solid $color-border-card;
+  background-color: $color-backgd-skills;
+  border-radius: 25px;
+  font-size: $size-pills-skills;
+  font-weight: 500;
+}
+
+@mixin projects-pills {
+  padding: 4px 10px;
+  border: 2px solid $color-border-pills;
   background-color: $color-background-projects-content;
   border-radius: 50px;
   font-weight: 600;
