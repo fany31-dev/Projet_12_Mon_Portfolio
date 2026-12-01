@@ -449,7 +449,10 @@
               <div class="path_card-front">
                 <span>2027 - 2028</span>
                 <h3>Objectif Full-stack</h3>
-                <p>Recherche d'une alternance</p>
+                <p>
+                  Recherche alternance<br />
+                  en cours
+                </p>
 
                 <img
                   class="path_card-front-arrowRotate"
@@ -499,17 +502,30 @@
               class="footer__form"
               id="contact__form"
             >
-              <input type="text" name="name" placeholder="Votre nom" required />
+              <label for="name" class="visibility-hidden">Nom</label
+              ><input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="Votre nom"
+                required
+              />
+              <label for="email" class="visibility-hidden">Email</label>
               <input
                 type="email"
+                id="email"
                 name="email"
+                autocomplete="email"
                 placeholder="Votre email"
                 required
               />
+              <label for="message" class="visibility-hidden">Message</label>
               <textarea
                 name="message"
+                id="message"
                 placeholder="Votre message..."
-                rows="3"
+                rows="5"
                 required
               ></textarea>
 
@@ -530,7 +546,7 @@
               <a
                 href="https://www.linkedin.com/in/stéphanie-r-859797167"
                 target="_blank"
-                aria-label="Mon lien LinkedIn"
+                aria-label="Consultez mon LinkedIn"
               >
                 <img
                   src="./assets/Logos/linkedin_logo.webp"
@@ -541,7 +557,7 @@
               <a
                 href="https://github.com/fany31-dev/"
                 target="_blank"
-                aria-label="Mon lien GitHub"
+                aria-label="Consulter mon lien GitHub"
               >
                 <img src="./assets/Logos/Github_logo.webp" alt="logo GitHub" />
               </a>
