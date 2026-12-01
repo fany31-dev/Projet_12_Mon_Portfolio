@@ -34,13 +34,24 @@
 .path_card {
   position: relative;
   z-index: 1;
-  width: 240px;
-  height: 240px;
+  width: 300px;
+  height: 300px;
   margin: 20px;
   padding: 0;
   border: 2px solid $color-border-card;
   background: $color-background-card;
   border-radius: 30px;
+
+  /* État initial : invisible et décalé vers la gauche */
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease-out;
+}
+
+/* État final : visible et à sa place */
+.path_card.visible {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 /* Point */
@@ -70,7 +81,21 @@
   transform: rotateY(180deg);
 }
 
-.path_card-front,
+.path_card-front {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border-radius: 30px;
+  backface-visibility: hidden;
+  border-top: 5px solid #97400e;
+  border-bottom: 5px solid #97400e;
+  border-left: 1px solid #97400e;
+  border-right: 1px solid #97400e;
+  justify-content: space-evenly;
+}
+
 .path_card-back {
   position: absolute;
   inset: 0;
@@ -79,53 +104,56 @@
   justify-content: center;
   align-items: center;
   padding: 10px;
+  padding-top: 10px;
   border-radius: 30px;
+  background: rgb(240, 206, 178);
   backface-visibility: hidden;
   border-top: 5px solid $color-border-pills;
   border-bottom: 5px solid $color-border-pills;
   border-left: 1px solid $color-border-pills;
   border-right: 1px solid $color-border-pills;
+  gap: 10px;
 }
 
 .path_card-front-arrowRotate {
-  width: 20px;
+  width: 13px;
   position: absolute;
   bottom: 10px;
-  right: 15px;
+  right: 10px;
 }
 
 .path_card-back {
   transform: rotateY(180deg);
 }
-
 .path_card:focus-visible {
   outline: 3px solid $color-border-pills;
   outline-offset: 6px;
 }
 
 .path_card-front {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 500;
   opacity: 1;
   text-align: center;
 }
 .path_card-front span {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 500;
   color: $color-text-secondary;
 }
 .path_card-front h3,
 .path_card-back h3 {
   color: $color-border-pills;
-  font-size: 18px;
+  font-size: 16px;
   padding: 5px;
 }
 
 .path_card p {
-  font-size: 16px;
-  font-weight: 400;
+  font-size: 14px;
+  font-weight: 500;
   color: $color-text-secondary;
 }
+
 /*******************responsive version desktop***********************/
 /* Medium devices (desktop < 1024px) */
 @media (max-width: 1024px) {
@@ -135,12 +163,11 @@
   .path_card {
     margin: 10px;
   }
-  .path_card-back h3,
-  .path_card-front h3 {
-    font-size: 16px;
+  .path_card-back h3 {
+    font-size: 14px;
   }
   .path_card p {
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 400;
   }
 }
@@ -167,8 +194,27 @@
     transform: translateX(-50%);
   }
 
+  /* Carte */
+  .path_card {
+    /* État initial : invisible et décalé vers la gauche */
+    opacity: 0;
+    transform: translateY(-50px);
+    transition: all 0.8s ease-out;
+  }
+
+  /* État final : visible et à sa place */
+  .path_card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
   .path_card::after {
     bottom: -20px;
+  }
+  .path_card-back h3 {
+    font-size: 16px;
+  }
+  .path_card p {
+    font-size: 14px;
   }
 }
 

@@ -44,3 +44,30 @@ cards.forEach((card) => {
     card.classList.toggle('is-flipped');
   });
 });
+
+/***************************animation apparition card flip******************************/
+
+document.addEventListener('DOMContentLoaded', function () {
+  const cards = document.querySelectorAll('.path_card');
+
+  // quand on arrive sur le container path animation cascade se lance
+  const observer = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          // delai pour apparition en cascade
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, index * 600); // 600ms de décalage entre chaque carte
+        }
+      });
+    },
+    {
+      threshold: 0.2, // L'animation se déclenche quand 20% de la carte est visible
+    }
+  );
+  // pour chaque card
+  cards.forEach((card) => {
+    observer.observe(card);
+  });
+});
