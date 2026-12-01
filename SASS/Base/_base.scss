@@ -18,6 +18,14 @@ body {
   background-color: $color-background-main;
 }
 
+:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #ffffffd0,
+    0 0 0 4px $color-border-pills;
+  border-radius: 15px;
+}
+
 h2 {
   font-size: $size-h2;
   padding: 10px;
