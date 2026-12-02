@@ -217,122 +217,27 @@
         </div>
       </section>
 
-      <section id="projects">
+      <section id="projects" class="projects">
         <div class="projects_title">
           <h2>Mes projets</h2>
         </div>
-        <div class="projects_grid">
-          <article class="projects_card">
-            <img
-              src="./assets/Vues_projects/Booki_vue_accueil.webp"
-              class="project_card-image"
-              alt="Visuel accueil du projet Booki"
-            />
 
-            <div class="projects_card-overlay">
-              <div class="projects_card-tags">
-                <div class="tags">
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>Figma</span>
-                </div>
-              </div>
-            </div>
-            <div class="projects_content">
-              <h3>BOOKI - Agence de voyage</h3>
-              <button
-                type="button"
-                class="projects_content-btnPills"
-                aria-label="Découvrir le projet"
-              >
-                Découvrir le projet
-              </button>
-            </div>
-          </article>
-          <article class="projects_card">
-            <img
-              src="./assets/Vues_projects/Sophie_Bluel_vue_accueil.webp"
-              class="project_card-image"
-              alt="Visuel de l'accueil du projet Sophie Bluel"
-            />
+        <div id="projects-grid" class="projects_grid"></div>
 
-            <div class="projects_card-overlay">
-              <div class="projects_card-tags">
-                <div class="tags">
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>JavaScript</span>
-                  <span>API Rest</span>
-                </div>
-              </div>
+        <aside
+          id="project-modal"
+          class="projects_modal"
+          aria-hidden="true"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-title"
+        >
+          <div class="projects_modal-overlay">
+            <div class="modal-wrapper js-modal-stop">
+              <div id="modal-content"></div>
             </div>
-            <div class="projects_content">
-              <h3>Sophie Bluel - Portfolio d'une photographe</h3>
-              <button
-                type="button"
-                class="projects_content-btnPills"
-                aria-label="Découvrir le projet"
-              >
-                Découvrir le projet
-              </button>
-            </div>
-          </article>
-          <article class="projects_card">
-            <img
-              src="./assets/"
-              class="project_card-image"
-              alt="Visuel Accueil du projet Kasa"
-            />
-
-            <div class="projects_card-overlay">
-              <div class="projects_card-tags">
-                <div class="tags">
-                  <span>React</span>
-                  <span>React Router</span>
-                  <span>Sass</span>
-                </div>
-              </div>
-            </div>
-            <div class="projects_content">
-              <h3>Kasa - Application de location immobiliére</h3>
-              <button
-                type="button"
-                class="projects_content-btnPills"
-                aria-label="Découvrir le projet"
-              >
-                Découvrir le projet
-              </button>
-            </div>
-          </article>
-          <article class="projects_card">
-            <img
-              src="./assets/"
-              class="project_card-image"
-              alt="Visuel Accueil du projet Argent Bank"
-            />
-
-            <div class="projects_card-overlay">
-              <div class="projects_card-tags">
-                <div class="tags">
-                  <span>React</span>
-                  <span>Redux Toolkit</span>
-                  <span>Swagger</span>
-                  <span>API Rest</span>
-                </div>
-              </div>
-            </div>
-            <div class="projects_content">
-              <h3>Argent Bank - Application bancaire</h3>
-              <button
-                type="button"
-                class="projects_content-btnPills"
-                aria-label="Découvrir le projet"
-              >
-                Découvrir le projet
-              </button>
-            </div>
-          </article>
-        </div>
+          </div>
+        </aside>
       </section>
 
       <section id="path">
@@ -582,4 +487,5 @@
   </body>
   <script src="./script/animation.js"></script>
   <script src="./script/index.js"></script>
+  <script src="./script/modal.js"></script>
 </html>
