@@ -4,15 +4,38 @@
   border: 1px solid $color-border-card;
   background-color: $color-backgd-skills;
   border-radius: 25px;
-  font-size: $size-pills-skills;
+  font-size: $size-pills-skills-m;
   font-weight: 500;
 }
 
 @mixin projects-pills {
   padding: 4px 10px;
   border: 2px solid $color-border-pills;
-  background-color: $color-background-projects-content;
+  background-color: $color-background-pills;
   border-radius: 50px;
-  font-weight: 600;
+  font-weight: 500;
   width: fit-content;
+  color: $color-text-cardModal;
+}
+
+@mixin btnOpen {
+  font-family: 'Poppins', sans-serif;
+  padding: 4px 10px;
+  border: 2px solid #97400e;
+  background-color: #e4c1a1;
+  border-radius: 50px;
+  font-weight: 500;
+  width: fit-content;
+  color: $color-text-secondary;
+}
+
+@mixin projects-tags {
+  min-width: 130px;
+  padding: 6px 13px;
+  border: 1px solid #748bf1;
+  color: $color-text-cardModal;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
 }

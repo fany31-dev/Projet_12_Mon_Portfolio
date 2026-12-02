@@ -34,8 +34,8 @@
 .path_card {
   position: relative;
   z-index: 1;
-  width: 300px;
-  height: 300px;
+  width: 340px;
+  height: 340px;
   margin: 20px;
   padding: 0;
   border: 2px solid $color-border-card;
@@ -106,7 +106,7 @@
   padding: 10px;
   padding-top: 10px;
   border-radius: 30px;
-  background: rgb(240, 206, 178);
+  background: $color-background-path;
   backface-visibility: hidden;
   border-top: 5px solid $color-border-pills;
   border-bottom: 5px solid $color-border-pills;
@@ -190,6 +190,7 @@
     top: 0;
     bottom: 0;
     left: 50%;
+    background-color: transparent;
     right: auto;
     transform: translateX(-50%);
   }

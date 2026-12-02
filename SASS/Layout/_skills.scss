@@ -31,11 +31,10 @@
   @include skills-pills;
   gap: 5px;
   transition: transform 0.5s ease;
-  font-size: $size-pills-skills-m;
 }
 
 .skills-list li:hover {
-  transform: scale(1.15);
+  transform: scale(1.1);
   background-color: rgb(0 0 0 / 44%);
   border: 1px solid $color-border-pills;
 }
@@ -64,6 +63,9 @@
 @media (max-width: 768px) {
   #skills {
     margin: 35px;
+  }
+  .skills-category {
+    margin: 0 10px;
   }
 }
 
