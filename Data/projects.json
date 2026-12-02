@@ -1,0 +1,150 @@
+[
+  {
+    "id": "ohmyfood",
+    "projectNumber": 4,
+    "title": "Ohmyfood",
+    "image": "",
+    "alt": "Visuel de la page d'accueil du projet Ohmyfood",
+
+    "contexte": "Développement d'un site mobile-first permettant aux utilisateurs de découvrir les menus de restaurants gastronomiques et de composer leurs commandes. Le projet mettait l'accent sur les animations CSS avancées et l'organisation du code avec Sass.",
+
+    "objectifs": [
+      "Concevoir une interface fluide et responsive.",
+      "Créer des animations CSS pour enrichir l'expérience utilisateur.",
+      "Structurer les styles à l'aide de Sass.",
+      "Respecter une approche mobile-first."
+    ],
+
+    "tags": ["HTML", "Sass", "CSS", "Animations", "Responsive Design"],
+
+    "skills": [
+      "Architecture Sass",
+      "Animations CSS",
+      "Responsive Design",
+      "Organisation des feuilles de style",
+      "Intégration mobile-first",
+      "Gestion des transitions et keyframes"
+    ],
+
+    "resultat": [
+      "Réalisation d'une interface moderne et responsive.",
+      "Mise en place d'animations fluides sur les différents composants.",
+      "Navigation intuitive améliorant l'expérience utilisateur."
+    ],
+
+    "amelioration": [
+      "Connexion à une API permettant la gestion réelle des commandes.",
+      "Ajout d'un espace utilisateur avec historique des réservations.",
+      "Optimisation des performances des animations sur mobile."
+    ],
+
+    "github": "https://github.com/votre-profil/ohmyfood",
+    "website": "https://votre-site-ohmyfood.netlify.app"
+  },
+
+  {
+    "id": "sophie-bluel",
+    "projectNumber": 6,
+    "title": "SOPHIE BLUEL",
+    "image": "",
+    "alt": "Visuel du projet Sophie Bluel",
+    "contexte": "Développement d'un portfolio dynamique pour une architecte d'intérieur intégrant un espace d'administration.",
+    "objectifs": [
+      "Permettre la gestion des projets via une API et mettre à jour le contenu de manière dynamique sans modifier le code source."
+    ],
+    "tags": ["HTML5", "CSS3", "Javascript", "API REST", "Github"],
+    "skills": [
+      "Manipulation du DOM",
+      "Gestion de l'authentification",
+      "Appels à des API Rest",
+      "Gestion des événements",
+      "Création d'interfaces dynamiques."
+    ],
+    "resultat": [
+      "Création d'un site administrable permettant d'ajouter ou de supprimer des projets directement depuis l'interface."
+    ],
+    "amelioration": [
+      "Amélioration de l'expérience utilisateur, optimisation des performances et refonte de l'interface d'administration."
+    ],
+    "github": "https://github.com/votre-profil/Sophie_bluel",
+    "website": ""
+  },
+
+  {
+    "id": "kasa",
+    "projectNumber": 7,
+    "title": "KASA",
+    "image": "",
+    "alt": "Visuel de la page d'accueil du projet Kasa",
+    "contexte": "Développement d'une plateforme de location immobilière affichant des logements et leurs informations détaillées.",
+
+    "objectifs": [
+      "Créer une application React moderne avec une navigation fluide et des composants réutilisables."
+    ],
+
+    "tags": ["React", "React Router ", "Sass", "Github"],
+
+    "skills": [
+      "Gestion du routage",
+      "Découpage de l'interface en composants React",
+      "Gestion des Props",
+      "Gestion des états",
+      "Manipulation de données JSON",
+      "Développement responsive"
+    ],
+
+    "resultat": [
+      "Réalisation d'une application performante offrant une navigation intuitive entre les différentes annonces immobilières."
+    ],
+
+    "amelioration": [
+      "Connexion à une API dynamique, ajout d'un moteur de recherche et mise en place d'un système de favoris."
+    ],
+
+    "github": "https://github.com/votre-profil/kasa",
+    "website": ""
+  },
+
+  {
+    "id": "argent-bank",
+    "projectNumber": 10,
+    "title": "Argent Bank",
+    "image": "",
+    "alt": "Visuel de la page d'accueil du projet Argent Bank",
+
+    "contexte": "Développement du front-end d'une application bancaire permettant aux utilisateurs d'accéder à leurs informations personnelles via une interface moderne.",
+
+    "objectifs": [
+      "Mettre en place une authentification sécurisée, connecter l'application à une API REST et gérer les données utilisateur de manière centralisée."
+    ],
+
+    "tags": [
+      "React",
+      "Redux Toolkit ",
+      "React Router ",
+      "Swagger ",
+      "API REST",
+      "MongoDB"
+    ],
+
+    "skills": [
+      "Développement React",
+      "Création d'une Single Page Application",
+      "Gestion de l'état global avec Redux",
+      "Gestion de l'authentification",
+      "Architecture de composants",
+      "Intégration et gestion des appels API"
+    ],
+
+    "resultat": [
+      "Application fonctionnelle permettant la connexion des utilisateurs et la consultation de leurs informations personnelles."
+    ],
+
+    "amelioration": [
+      "Ajout de la gestion des transactions, amélioration de la sécurité et enrichissement des fonctionnalités utilisateur."
+    ],
+
+    "github": "",
+    "website": ""
+  }
+]
