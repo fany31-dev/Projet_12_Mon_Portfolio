@@ -49,7 +49,7 @@ function displayProjects(projects) {
     });
 
     /*Ajout des cards dans section Projects*/
-    card.appendChild(cardTitle);
+    cardContent.appendChild(cardTitle);
     card.appendChild(btnOpenModal);
     card.appendChild(imageElement);
     card.appendChild(cardContent);
@@ -74,34 +74,34 @@ function setCardModal(project) {
 
   /* creation titre*/
   const cardModalTitle = document.createElement('h3');
-  cardModalTitle.id = 'modal-title';
+  cardModalTitle.id = 'cardModal_title';
   cardModalTitle.textContent = project.title;
 
   /* creation image*/
   const cardModalImage = document.createElement('img');
   cardModalImage.src = project.image;
   cardModalImage.alt = project.alt;
-  cardModalImage.className = 'projects_cardModal-image';
+  cardModalImage.className = 'cardModal_image';
 
   /* creation Titre CONTEXTE */
   const contexteTitle = document.createElement('h4');
   contexteTitle.textContent = 'Contexte';
-  contexteTitle.className = 'projects_cardModal-contexteTitle';
+  contexteTitle.className = 'cardModal_contexte-title';
 
   /* creation CONTENT CONTEXTE */
   const contentContexte = document.createElement('p');
   contentContexte.textContent = project.contexte;
-  contentContexte.className = 'projects_cardModal-contexteContent';
+  contentContexte.className = 'cardModal_contexte-content';
 
   /* creation Titre objectifs */
   const objectifsTitle = document.createElement('h4');
   objectifsTitle.textContent = 'Objectifs';
-  objectifsTitle.className = 'projects_cardModal-objectifsTitle';
+  objectifsTitle.className = 'cardModal_objectifs-title';
 
   /* creation content objectifs */
   const objectifsContent = document.createElement('p');
   objectifsContent.textContent = project.objectifs;
-  objectifsContent.className = 'projects_cardModal-objectifContent';
+  objectifsContent.className = 'cardModal_objectif-content';
 
   /* creation Titre tags */
   const tagsTitle = document.createElement('h4');
@@ -110,10 +110,10 @@ function setCardModal(project) {
   /* creation liste de tags */
   function createTags(tags) {
     const tagsContainer = document.createElement('div');
-    tagsContainer.className = 'projects_cardModal-tagsContainer';
+    tagsContainer.className = 'cardModal_tags-container';
     tags.forEach((tag) => {
       const tagElement = document.createElement('span');
-      tagElement.className = 'projects_cardModal-tags';
+      tagElement.className = 'cardModal_tags-list';
       tagElement.textContent = tag;
       tagsContainer.appendChild(tagElement);
     });
@@ -127,7 +127,7 @@ function setCardModal(project) {
   /* creation Liste skills*/
   function listSkills(skills) {
     const skillsElement = document.createElement('ul');
-    skillsElement.className = 'projects_cardModal-skills';
+    skillsElement.className = 'cardModal_skills';
     skills.forEach((skill) => {
       const li = document.createElement('li');
       li.textContent = skill;
@@ -143,7 +143,7 @@ function setCardModal(project) {
   /* creation content resultat */
   const resultatContent = document.createElement('p');
   resultatContent.textContent = project.resultat;
-  resultatContent.className = 'projects_cardModal-resultatContent';
+  resultatContent.className = 'cardModal_resultat-content';
 
   /* creation Titre amelioration */
   const ameliorationTitle = document.createElement('h4');
@@ -152,7 +152,11 @@ function setCardModal(project) {
   /* creation content amelioration */
   const ameliorationContent = document.createElement('p');
   ameliorationContent.textContent = project.amelioration;
-  ameliorationContent.className = 'projects_cardModal-ameliorationContent';
+  ameliorationContent.className = 'cardModal_amelioration-content';
+
+  /* creation linkContainer*/
+  const linkContainer = document.createElement('div');
+  linkContainer.className = 'cardModal_link-container';
 
   /* creation lien vers Github */
   const githubLink = document.createElement('a');
@@ -184,8 +188,9 @@ function setCardModal(project) {
   modalContent.appendChild(resultatContent);
   modalContent.appendChild(ameliorationTitle);
   modalContent.appendChild(ameliorationContent);
-  modalContent.appendChild(githubLink);
-  modalContent.appendChild(websiteLink);
+  linkContainer.appendChild(githubLink);
+  linkContainer.appendChild(websiteLink);
+  modalContent.appendChild(linkContainer);
 }
 
 /********************************************************************/
