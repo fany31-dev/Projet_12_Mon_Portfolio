@@ -9,6 +9,8 @@ $color-text-secondary: #1b2a52;
 $color-text-tertiary: #f0f4ff;
 $color-text-orange: rgb(167, 113, 13);
 $color-text-footer: white;
+$color-text-title-cardModal: #4771e2;
+$color-text-cardModal: white;
 
 /*******Backgrounds********/
 $color-background-main: #ffffff;
@@ -18,7 +20,9 @@ $color-background-logo: rgb(104, 128, 238);
 $color-backgd-nav: rgb(136, 155, 236);
 $color-backgd-skills: rgba(0, 0, 0, 0.151);
 $color-background-card: rgba(241, 234, 234, 0.856);
-$color-background-projects-content: #e7a262;
+$color-background-path: rgb(240, 206, 178);
+$color-background-pills: #e4c1a1;
+$color-background-modalWrapper: #1f1d33;
 $color-background-footer: #0c0920;
 $color-background-btn-footer: #333;
 
@@ -54,6 +58,7 @@ $size-h2: 26px;
 $size-h2-m: 24px;
 $size-h2-s: 12px;
 
+$size-h3-l: 35px;
 $size-h3: 22px;
 $size-h3-m: 20px;
 $size-h3-s: 18px;

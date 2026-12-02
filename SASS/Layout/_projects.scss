@@ -1,3 +1,4 @@
+/*************************************************/
 /**************************section projets*******************/
 #projects {
   display: flex;
@@ -6,119 +7,256 @@
   background-color: $color-background-section;
   margin: 50px;
   padding: 20px;
-  border-radius: 25px;
+  border-radius: 50px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
 .projects_grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(2, minmax(320px, 1fr));
   gap: 20px;
+  margin: 10px;
 }
-
 /*******cards********************/
-
 .projects_card {
+  position: relative;
+  min-height: 420px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  position: relative;
-  overflow: hidden;
-  border-radius: 25px;
+  gap: 5px;
+  border-radius: 50px;
+  border: 2px solid $color-border-nav;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-  border: 2px solid $color-border-card;
-  background-color: $color-background-card;
-  transition: all 0.5s ease;
+  background-color: $color-background-main;
+  transition: transform 0.5s ease;
 }
 
 .projects_card:hover {
-  transform: translateY(+15px);
+  transform: scale(1.08);
 }
 
-.project_card-image {
-  width: 99%;
-  height: 350px;
-  object-fit: cover;
+/**************image*****************/
+.projects_card-image {
   display: block;
-  transition: transform 0.6s ease;
+  width: 100%;
+  height: 77%;
+  border-radius: 50px 50px 0px 0px;
+  margin-bottom: 10px;
+  object-fit: fill;
 }
 
-.project_card:hover img {
-  transform: scale(1.15);
+.cardModal_image {
+  display: block;
+  width: 80%;
+  height: 400px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  object-fit: cover;
 }
 
-.projects_card-overlay {
+/***************bouton ouverture et fermeture de la modale***********************/
+.projects_card-btnOpen {
+  position: absolute;
+  bottom: 15px;
+  padding: 10px;
+  @include btnOpen;
+}
+
+/***************fermeture de la modale *********************/
+
+.btn-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  border: none;
+  border-radius: 25%;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.btn-close:hover,
+.btn-close:focus-visible {
+  background-color: $color-background-pills;
+}
+
+.btn-close i {
+  font-size: 25px;
+  background-color: #4771e2;
+}
+
+/***************Style - titre - texte***********************/
+.projects_card h3 {
+  padding: 0;
+  font-size: $size-text-xl;
+}
+
+#cardModal_title {
+  margin: 20px;
+  text-align: center;
+  color: $color-text-title-cardModal;
+  font-size: $size-h3-l;
+}
+
+.modal-wrapper h4 {
+  color: $color-text-title-cardModal;
+  padding-top: 35px;
+}
+
+#modal-content p,
+#modal-content li {
+  color: $color-text-cardModal;
+  list-style: circle;
+}
+
+/***************modale*******************/
+.projects_modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.projects_modal.open {
+  display: flex;
+}
+
+/***************fond modale - overlay*******************/
+.projects_modal-overlay {
   position: absolute;
   inset: 0;
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
   display: flex;
-  flex-direction: column;
-  padding: 20px;
-}
-
-/****************tags***********/
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  opacity: 0;
-  transform: translateY(-10px);
-  transition: 0.6s ease;
-}
-
-.projects_card:hover .tags {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.tags span {
-  @include projects-style-pills;
-  font-size: $size-text-s;
-}
-
-/**************content*************/
-.projects_content {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  position: absolute;
-  bottom: 0;
-  padding: 10px;
-  margin: 10px;
-  gap: 8px;
+}
+/***********fenetre modale****************/
+.modal-wrapper {
+  position: relative;
+  z-index: 2;
+  width: min(1000px, 95vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px;
   border-radius: 25px;
-
-  opacity: 0;
-  transform: translateY(+100px);
-  transition: 0.6s ease;
+  background-color: #171620;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+#modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px;
+  align-items: center;
 }
 
-.projects_card:hover img {
-  opacity: 0.18;
-  transform: translateY(0);
+/********************TAGS*********************************/
+.cardModal_tags-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  align-content: center;
+  flex-wrap: wrap;
 }
 
-.projects_card:hover .projects_content {
-  opacity: 1.8;
-  transform: translateY(0);
+.cardModal_tags-list {
+  @include projects-tags;
+  text-align: center;
 }
 
-.projects_content h3 {
-  font-size: $size-h3;
+/*************skills*******************/
+.projects_cardModal-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding-left: 20px;
 }
 
-.projects_content-btnPills {
-  font-size: $size-text;
-  @include projects-style-pills;
+.projects_cardModal-skills li {
+  line-height: 1.2;
+}
+
+/****************lien**********/
+#modal-content a {
+  padding: 10px;
+  border: 1px solid black;
+  background-color: $color-background-pills;
+  border-radius: 50px;
+  font-weight: 500;
+  width: fit-content;
+  color: $color-text-secondary;
+}
+
+.cardModal_link-container {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  gap: 50px;
+  padding-top: 35px;
+}
+
+/***************fermeture de la modale *********************/
+
+.btn-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  border: none;
+  border-radius: 25%;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.btn-close:hover,
+.btn-close:focus-visible {
+  background-color: $color-background-pills;
+}
+
+.btn-close i {
+  font-size: 25px;
+}
+
+/****************scrollbar**********/
+.modal-wrapper::-webkit-scrollbar {
+  width: 8px;
+}
+.modal-wrapper::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background-color: #4771e2;
 }
 
 /*******************************************************************/
-/*******************responsive version mobile***********************/
-/* Medium devices (mobile < 768px) */
+/*******************responsive version tablet***********************/
 @media (max-width: 768px) {
   #projects {
+    margin: 35px;
+  }
+  .projects_grid {
+    grid-template-columns: repeat(1, minmax(320px, 1fr));
+    gap: 10px;
     margin: 20px;
+  }
+  .projects_card {
+    margin: 0 10px;
+  }
+  .projects_card:hover {
+    transform: scale(1.04);
   }
 }
 
