@@ -2,6 +2,9 @@
 /*****************Variables globales*****************/
 /***************************************************/
 let projects = [];
+let previouslyFocusedElement = null;
+const focusableSelector =
+  "button, input, select, textarea, a[href], [tabindex]:not([tabindex='-1'])";
 
 const modal = document.querySelector('#project-modal');
 const modalContent = document.querySelector('#modal-content');
@@ -184,3 +187,62 @@ function setCardModal(project) {
   modalContent.appendChild(githubLink);
   modalContent.appendChild(websiteLink);
 }
+
+/********************************************************************/
+/********récupération des données depuis le fichier json*************/
+async function getDataProject() {
+  try {
+    const response = await fetch('./Data/projects.json');
+    if (!response.ok) {
+      throw new Error(`Response status: ${response.status}`);
+    }
+    /*Données/réponses retournées par le fichier json */
+    projects = await response.json();
+    displayProjects(projects);
+  } catch (error) {
+    console.error('Erreur chargement projets :', error.message);
+  }
+}
+getDataProject();
+
+/********************************************************************/
+/************************Ouverture de la modale**********************/
+/********************************************************************/
+function openModal() {
+  // Récupère les éléments focusables dans la modale ouverte
+  previouslyFocusedElement = document.activeElement;
+  modal.style.display = 'flex';
+  modal.setAttribute('aria-hidden', 'false');
+  modal.setAttribute('aria-modal', 'true');
+  const firstFocusable = modal.querySelector(focusableSelector);
+  // Focus sur le premier élément focusable
+  firstFocusable?.focus();
+}
+
+/********************************************************************/
+/************************Fermeture de la modale**********************/
+/********************************************************************/
+function closeModal() {
+  modal.style.display = 'none';
+  modal.setAttribute('aria-hidden', 'true');
+  modal.removeAttribute('aria-modal');
+  if (previouslyFocusedElement) {
+    previouslyFocusedElement.focus();
+  }
+}
+
+/********************************************************************/
+/**Gestion de la fermeture avec la touche Echap**/
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') {
+    closeModal();
+  }
+});
+
+/********************************************************************/
+/**Gestion de la fermeture de l'overlay**/
+modal.addEventListener('click', (event) => {
+  if (event.target === modal) {
+    closeModal();
+  }
+});
