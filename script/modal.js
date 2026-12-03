@@ -5,7 +5,6 @@ let projects = [];
 let previouslyFocusedElement = null;
 const focusableSelector =
   "button, input, select, textarea, a[href], [tabindex]:not([tabindex='-1'])";
-
 const modal = document.querySelector('#project-modal');
 const modalContent = document.querySelector('#modal-content');
 
@@ -50,7 +49,7 @@ function displayProjects(projects) {
 
     /*Ajout des cards dans section Projects*/
     cardContent.appendChild(cardTitle);
-    card.appendChild(btnOpenModal);
+    cardContent.appendChild(btnOpenModal);
     card.appendChild(imageElement);
     card.appendChild(cardContent);
     projectSection.appendChild(card);
@@ -72,16 +71,11 @@ function setCardModal(project) {
   /* gestion du bouton Fermeture modale */
   btnCloseModal.addEventListener('click', closeModal);
 
-  /* creation titre*/
-  const cardModalTitle = document.createElement('h3');
-  cardModalTitle.id = 'cardModal_title';
-  cardModalTitle.textContent = project.title;
-
   /* creation image*/
-  const cardModalImage = document.createElement('img');
-  cardModalImage.src = project.image;
-  cardModalImage.alt = project.alt;
-  cardModalImage.className = 'cardModal_image';
+  const cardModalLogo = document.createElement('img');
+  cardModalLogo.src = project.imageLogo;
+  cardModalLogo.alt = project.altLogo;
+  cardModalLogo.className = 'cardModal_logo';
 
   /* creation Titre CONTEXTE */
   const contexteTitle = document.createElement('h4');
@@ -166,16 +160,16 @@ function setCardModal(project) {
   githubLink.textContent = 'Voir le code GitHub';
 
   /* creation lien vers site projet */
+
   const websiteLink = document.createElement('a');
   websiteLink.href = project.website;
   websiteLink.target = '_blank';
   websiteLink.rel = 'noopener noreferrer';
-  websiteLink.textContent = 'Voir le projet';
+  websiteLink.textContent = 'Découvrir le site';
 
   /*Ajout des element modal dans modalContent*/
   modalContent.appendChild(btnCloseModal);
-  modalContent.appendChild(cardModalTitle);
-  modalContent.appendChild(cardModalImage);
+  modalContent.appendChild(cardModalLogo);
   modalContent.appendChild(contexteTitle);
   modalContent.appendChild(contentContexte);
   modalContent.appendChild(objectifsTitle);
