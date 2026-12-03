@@ -10,7 +10,6 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  max-width: 1660px;
   cursor: pointer;
 }
 
@@ -51,7 +50,14 @@ button {
   }
   h3 {
     padding: 0;
-    font-size: 20px;
+    font-size: 16px;
+  }
+}
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 768px) */
+@media (max-width: 768px) {
+  h2 {
+    padding: 10px;
   }
 }
 /**************formulaire*******************/
@@ -114,7 +120,7 @@ button {
   padding: 20px;
   text-align: center;
   align-items: center;
-  gap: 20px;
+  gap: 15px;
   max-width: 360px;
 }
 
@@ -135,9 +141,10 @@ button {
   border: 2px solid #97400e;
   background-color: #e4c1a1;
   border-radius: 50px;
-  font-weight: 500;
+  font-weight: 600;
   width: fit-content;
-  color: white;
+  color: #1b2a52;
+  font-size: 16px;
 }
 
 /******************responsive version desktop************************/
@@ -326,8 +333,8 @@ button {
   display: none;
 }
 
-/******************responsive version tablet************************/
-/* Medium devices (tablet> 1024px) */
+/******************responsive************************/
+/* Medium devices (media > 1024px) */
 @media (max-width: 1024px) {
   #about {
     gap: 5px;
@@ -349,8 +356,8 @@ button {
     margin: 10px;
   }
 }
-/*******************responsive version mobile***********************/
-/* Medium devices (mobile < 768px) */
+/*******************responsive version tablet***********************/
+/* Medium devices (media < 768px) */
 @media (max-width: 768px) {
   #about {
     margin: 35px;
@@ -583,7 +590,7 @@ header {
 /*******************Navigation******************/
 .header__nav {
   position: absolute;
-  padding: 30px;
+  padding: 35px;
   display: flex;
   justify-content: space-between;
   width: 100%;
@@ -603,7 +610,7 @@ header {
 }
 
 .header_nav-links li {
-  margin: 0 20px;
+  margin: 0 15px;
 }
 
 .header__nav-item:hover,
@@ -641,9 +648,16 @@ header {
   object-fit: cover;
 }
 
+.header__banner img {
+  width: 100%;
+  height: 40vh;
+  overflow: hidden;
+  object-fit: cover;
+}
+
 .header__banner-text {
   position: absolute;
-  top: 130px;
+  top: 140px;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -659,26 +673,30 @@ header {
 }
 
 /********************************************************************/
-/******************responsive version tablet************************/
-/* Medium devices (tablet> 1024px) */
+/******************responsive ************************/
+/* Medium devices (media > 1024px) */
 @media (max-width: 1024px) {
   header {
-    height: 35vh;
+    height: 30vh;
   }
+  /*******************banniere******************/
   .header__banner {
-    height: 35vh;
+    height: 30vh;
   }
   .header__banner-title,
   .header__banner-p {
     font-size: 28px;
   }
 }
-/*******************responsive version mobile***********************/
-/* Medium devices (mobile < 768px) */
+/*******************responsive version tablet***********************/
+/* Medium devices (media < 768px) */
 @media (max-width: 768px) {
   header {
     height: 35vh;
     padding: 0;
+  }
+  .header__banner {
+    height: 35vh;
   }
   .header_nav-logo {
     position: absolute;
@@ -693,7 +711,6 @@ header {
     left: 0;
     position: absolute;
     width: 100%;
-    height: 35vh;
     margin-left: -100%;
     z-index: 100;
     transition: all 0.5s ease;
@@ -703,9 +720,10 @@ header {
     margin-left: 0;
   }
   .header_nav-links ul {
+    height: 30vh;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 8px;
     margin-top: 60px;
   }
   .header_nav-menuHamburger {
@@ -731,6 +749,38 @@ header {
   }
   .invisible {
     display: none;
+  }
+}
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 468px) */
+@media (max-width: 468px) {
+  header {
+    height: 35vh;
+    padding: 0;
+  }
+  .header__banner {
+    height: 35vh;
+  }
+  .header_nav-links ul {
+    height: 30vh;
+    gap: 8px;
+    margin-top: 65px;
+  }
+}
+/*******************responsive version mobile***********************/
+/* Medium devices (mobile < 375px) */
+@media screen and (max-width: 375px) {
+  header {
+    height: 40vh;
+    padding: 0;
+  }
+  .header__banner {
+    height: 40vh;
+  }
+  .header_nav-links ul {
+    height: 32vh;
+    gap: 10px;
+    margin-top: 60px;
   }
 }
 #path {
@@ -786,6 +836,10 @@ header {
 .path_card.visible {
   opacity: 1;
   transform: translateX(0);
+}
+
+.path_card.visible:hover {
+  transform: scale(1.06);
 }
 
 /* Point */
@@ -992,60 +1046,69 @@ header {
 
 .projects_grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(320px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
   margin: 10px;
 }
 
 /*******cards********************/
 .projects_card {
-  position: relative;
-  min-height: 420px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 5px;
-  border-radius: 50px;
-  border: 2px solid #7a5ba6;
+  overflow: hidden;
+  border-radius: 25px;
+  border: 1px solid #7a5ba6;
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
   background-color: #ffffff;
-  transition: transform 0.5s ease;
+  transition: transform 0.3s ease;
 }
 
 .projects_card:hover {
-  transform: scale(1.08);
+  transform: translateY(-6px);
+  border-color: #4771e2;
 }
 
 /**************image*****************/
 .projects_card-image {
   display: block;
   width: 100%;
-  height: 77%;
-  border-radius: 50px 50px 0px 0px;
-  margin-bottom: 10px;
-  object-fit: fill;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  padding: 10px;
 }
 
-.cardModal_image {
-  display: block;
-  width: 80%;
-  height: 400px;
-  margin-bottom: 10px;
-  border-radius: 20px;
-  object-fit: cover;
+.cardModal_logo {
+  background-color: #e4c1a1;
+  border-radius: 25px;
+  margin: 40px auto;
+  padding: 10px;
+  min-width: 230px;
+  height: 80px;
+}
+
+/***************content**************/
+.projects_card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  padding: 15px;
+}
+
+.projects_card-title {
+  margin: 0;
+  text-align: center;
 }
 
 /***************bouton ouverture et fermeture de la modale***********************/
 .projects_card-btnOpen {
-  position: absolute;
-  bottom: 15px;
-  padding: 10px;
+  position: static;
   font-family: "Poppins", sans-serif;
-  padding: 4px 10px;
+  padding: 6px 15px;
   border: 2px solid #97400e;
   background-color: #e4c1a1;
   border-radius: 50px;
-  font-weight: 500;
+  font-weight: 600;
   width: fit-content;
   color: #1b2a52;
 }
@@ -1082,22 +1145,21 @@ header {
   font-size: 22px;
 }
 
-#cardModal_title {
-  margin: 20px;
-  text-align: center;
-  color: #4771e2;
-  font-size: 35px;
-}
-
 .modal-wrapper h4 {
   color: #4771e2;
   padding-top: 35px;
 }
 
-#modal-content p,
+#modal-content p {
+  color: white;
+  text-align: justify;
+  width: 80%;
+}
+
 #modal-content li {
   color: white;
   list-style: circle;
+  line-height: 2.5;
 }
 
 /***************modale*******************/
@@ -1150,35 +1212,24 @@ header {
 /********************TAGS*********************************/
 .cardModal_tags-container {
   display: flex;
-  gap: 20px;
+  gap: 10px;
   align-items: center;
   align-content: center;
   flex-wrap: wrap;
+  justify-content: center;
+  width: 90%;
 }
 
 .cardModal_tags-list {
-  min-width: 130px;
+  min-width: 120px;
   padding: 6px 13px;
   border: 1px solid #748bf1;
   color: white;
   border-radius: 25px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   text-align: center;
   text-align: center;
-}
-
-/*************skills*******************/
-.projects_cardModal-skills {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin: 0;
-  padding-left: 20px;
-}
-
-.projects_cardModal-skills li {
-  line-height: 1.2;
 }
 
 /****************lien**********/
@@ -1190,6 +1241,8 @@ header {
   font-weight: 500;
   width: fit-content;
   color: #1b2a52;
+  text-align: center;
+  font-size: 16px;
 }
 
 .cardModal_link-container {
@@ -1243,22 +1296,73 @@ header {
     margin: 35px;
   }
   .projects_grid {
-    grid-template-columns: repeat(1, minmax(320px, 1fr));
-    gap: 10px;
-    margin: 20px;
-  }
-  .projects_card {
     margin: 0 10px;
+    padding: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }
-  .projects_card:hover {
-    transform: scale(1.04);
+  /***************fermeture de la modale *********************/
+  .btn-close:hover,
+  .btn-close:focus-visible {
+    background-color: #e4c1a1;
+  }
+  /***************fermeture de la modale *********************/
+  .btn-close {
+    width: 20px;
+    height: 20px;
+  }
+  .btn-close i {
+    font-size: 20px;
   }
 }
+/***************Style - titre - texte***********************/
+.projects_card h3 {
+  font-size: 20px;
+}
+
+.modal-wrapper h4 {
+  padding-top: 25px;
+}
+
+#modal-content p {
+  width: 80%;
+}
+
+#modal-content li {
+  line-height: 1.5;
+}
+
+/***********fenetre modale****************/
+.modal-wrapper {
+  padding: 15px;
+}
+
+#modal-content {
+  margin: 15px;
+}
+
+/****************lien**********/
+#modal-content a {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.cardModal_link-container {
+  gap: 20px;
+}
+
 /*******************responsive version mobile***********************/
 /* Medium devices (mobile < 468px) */
 @media (max-width: 468px) {
   #projects {
     margin: 20px;
+  }
+  .projects_grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+    margin: 0;
+  }
+  .cardModal_skills {
+    width: 80%;
   }
 }
 #skills {
@@ -1273,7 +1377,7 @@ header {
 }
 
 .skills-category {
-  padding: 20px;
+  padding: 15px;
   background-color: rgba(241, 234, 234, 0.856);
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
@@ -1290,6 +1394,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   min-width: 130px;
   padding: 6px 13px;
   border: 1px solid #748bf1;
@@ -1297,13 +1402,13 @@ header {
   border-radius: 25px;
   font-size: 12px;
   font-weight: 500;
-  gap: 5px;
+  gap: 8px;
   transition: transform 0.5s ease;
 }
 
 .skills-list li:hover {
   transform: scale(1.1);
-  background-color: rgba(0, 0, 0, 0.44);
+  background-color: rgba(0, 0, 0, 0.233);
   border: 1px solid #97400e;
 }
 
@@ -1318,7 +1423,7 @@ header {
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
   #skills {
-    gap: 10px;
+    gap: 8px;
   }
   .skills-list {
     padding: 10px 0;
