@@ -1364,6 +1364,9 @@ header {
   .cardModal_skills {
     width: 80%;
   }
+  #modal-content p {
+    text-align: center;
+  }
 }
 #skills {
   display: flex;
