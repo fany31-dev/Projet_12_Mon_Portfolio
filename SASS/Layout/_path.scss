@@ -53,7 +53,9 @@
   opacity: 1;
   transform: translateX(0);
 }
-
+.path_card.visible:hover {
+  transform: scale(1.06);
+}
 /* Point */
 .path_card::after {
   content: '';

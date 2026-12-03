@@ -11,7 +11,7 @@
 }
 
 .skills-category {
-  padding: 20px;
+  padding: 15px;
   background-color: $color-background-card;
   border-radius: 25px;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
@@ -28,14 +28,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   @include skills-pills;
-  gap: 5px;
+  gap: 8px;
   transition: transform 0.5s ease;
 }
 
 .skills-list li:hover {
   transform: scale(1.1);
-  background-color: rgb(0 0 0 / 44%);
+  background-color: rgba(0, 0, 0, 0.233);
   border: 1px solid $color-border-pills;
 }
 
@@ -50,7 +51,7 @@
 /* Medium devices (tablet> 1024px) */
 @media (max-width: 1024px) {
   #skills {
-    gap: 10px;
+    gap: 8px;
   }
   .skills-list {
     padding: 10px 0;

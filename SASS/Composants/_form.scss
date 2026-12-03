@@ -58,7 +58,7 @@
   padding: 20px;
   text-align: center;
   align-items: center;
-  gap: 20px;
+  gap: 15px;
   max-width: 360px;
 }
 
@@ -75,7 +75,7 @@
 }
 
 .footer__contact-successMessage button {
-  @include projects-pills;
+  @include btnForm;
 }
 
 /******************responsive version desktop************************/
