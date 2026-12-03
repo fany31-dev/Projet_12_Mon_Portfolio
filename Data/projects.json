@@ -3,9 +3,10 @@
     "id": "ohmyfood",
     "projectNumber": 4,
     "title": "Ohmyfood",
-    "image": "",
+    "image": "./assets/projects/ohmyfood-accueil.webp",
     "alt": "Visuel de la page d'accueil du projet Ohmyfood",
-
+    "imageLogo": "./assets/projects/ohmyfood.webp",
+    "altLogo": "Logo du projet Ohmyfood",
     "contexte": "Développement d'un site mobile-first permettant aux utilisateurs de découvrir les menus de restaurants gastronomiques et de composer leurs commandes. Le projet mettait l'accent sur les animations CSS avancées et l'organisation du code avec Sass.",
 
     "objectifs": [
@@ -38,16 +39,18 @@
       "Optimisation des performances des animations sur mobile."
     ],
 
-    "github": "https://github.com/votre-profil/ohmyfood",
-    "website": "https://votre-site-ohmyfood.netlify.app"
+    "github": "https://github.com/fany31-dev/Oh_my_food_Projet_4.git",
+    "website": "https://fany31-dev.github.io/Oh_my_food_Projet_4/"
   },
 
   {
     "id": "sophie-bluel",
     "projectNumber": 6,
-    "title": "SOPHIE BLUEL",
-    "image": "",
-    "alt": "Visuel du projet Sophie Bluel",
+    "title": "Sophie Bluel",
+    "image": "./assets/projects/sophie-bluel-accueil.webp",
+    "alt": "Visuel de la page d'accueil du projet Ohmyfood",
+    "imageLogo": "./assets/projects/logo-sophie-bluel.webp",
+    "altLogo": "Logo du projet Sophie Bluel",
     "contexte": "Développement d'un portfolio dynamique pour une architecte d'intérieur intégrant un espace d'administration.",
     "objectifs": [
       "Permettre la gestion des projets via une API et mettre à jour le contenu de manière dynamique sans modifier le code source."
@@ -66,7 +69,7 @@
     "amelioration": [
       "Amélioration de l'expérience utilisateur, optimisation des performances et refonte de l'interface d'administration."
     ],
-    "github": "https://github.com/votre-profil/Sophie_bluel",
+    "github": "https://github.com/fany31-dev/Projet_6_Sophie_Bluel_FrontEnd.git",
     "website": ""
   },
 
@@ -74,8 +77,10 @@
     "id": "kasa",
     "projectNumber": 7,
     "title": "KASA",
-    "image": "",
+    "image": "./assets/projects/kasa-accueil.webp",
     "alt": "Visuel de la page d'accueil du projet Kasa",
+    "imageLogo": "./assets/projects/kasa-logo.webp",
+    "altLogo": "Logo du projet Kasa",
     "contexte": "Développement d'une plateforme de location immobilière affichant des logements et leurs informations détaillées.",
 
     "objectifs": [
@@ -101,7 +106,7 @@
       "Connexion à une API dynamique, ajout d'un moteur de recherche et mise en place d'un système de favoris."
     ],
 
-    "github": "https://github.com/votre-profil/kasa",
+    "github": "https://github.com/fany31-dev/Projet_7_KASA.git",
     "website": ""
   },
 
@@ -109,8 +114,10 @@
     "id": "argent-bank",
     "projectNumber": 10,
     "title": "Argent Bank",
-    "image": "",
+    "image": "./assets/projects/argent-bank-accueil.webp",
     "alt": "Visuel de la page d'accueil du projet Argent Bank",
+    "imageLogo": "./assets/projects/argentBankLogo.webp",
+    "altLogo": "Logo du projet Argent Bank",
 
     "contexte": "Développement du front-end d'une application bancaire permettant aux utilisateurs d'accéder à leurs informations personnelles via une interface moderne.",
 
@@ -144,7 +151,7 @@
       "Ajout de la gestion des transactions, amélioration de la sécurité et enrichissement des fonctionnalités utilisateur."
     ],
 
-    "github": "",
+    "github": "https://github.com/fany31-dev/Argentbank_frontend.git",
     "website": ""
   }
 ]
