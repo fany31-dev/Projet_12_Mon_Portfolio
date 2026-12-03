@@ -1232,6 +1232,10 @@ header {
   text-align: center;
 }
 
+.cardModal_skills {
+  width: auto;
+}
+
 /****************lien**********/
 #modal-content a {
   padding: 10px;
@@ -1366,6 +1370,9 @@ header {
   }
   #modal-content p {
     text-align: center;
+  }
+  .cardModal_logo {
+    max-width: 210px;
   }
 }
 #skills {

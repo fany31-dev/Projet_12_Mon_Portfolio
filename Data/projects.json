@@ -8,13 +8,8 @@
     "imageLogo": "./assets/projects/ohmyfood.webp",
     "altLogo": "Logo du projet Ohmyfood",
     "contexte": "Développement d'un site mobile-first permettant aux utilisateurs de découvrir les menus de restaurants gastronomiques et de composer leurs commandes. Le projet mettait l'accent sur les animations CSS avancées et l'organisation du code avec Sass.",
-
-    "objectifs": [
-      "Concevoir une interface fluide et responsive.",
-      "Créer des animations CSS pour enrichir l'expérience utilisateur.",
-      "Structurer les styles à l'aide de Sass.",
-      "Respecter une approche mobile-first."
-    ],
+    "objectifs": 
+      "Concevoir une interface fluide et responsive. Créer des animations CSS pour enrichir l'expérience utilisateur. Structurer les styles à l'aide de Sass. Respecter une approche mobile-first.",
 
     "tags": ["HTML", "Sass", "CSS", "Animations", "Responsive Design"],
 
@@ -27,17 +22,11 @@
       "Gestion des transitions et keyframes"
     ],
 
-    "resultat": [
-      "Réalisation d'une interface moderne et responsive.",
-      "Mise en place d'animations fluides sur les différents composants.",
-      "Navigation intuitive améliorant l'expérience utilisateur."
-    ],
+    "resultat":
+      "Réalisation d'une interface moderne et responsive. Application fonctionnelle permettant la connexion des utilisateurs et la consultation de leurs informations personnelles. Mise en place d'animations fluides sur les différents composants. Navigation intuitive améliorant l'expérience utilisateur.",
 
-    "amelioration": [
-      "Connexion à une API permettant la gestion réelle des commandes.",
-      "Ajout d'un espace utilisateur avec historique des réservations.",
-      "Optimisation des performances des animations sur mobile."
-    ],
+    "amelioration":
+      "Connexion à une API permettant la gestion réelle des commandes. Ajout d'un espace utilisateur avec historique des réservations. Optimisation des performances des animations sur mobile.",
 
     "github": "https://github.com/fany31-dev/Oh_my_food_Projet_4.git",
     "website": "https://fany31-dev.github.io/Oh_my_food_Projet_4/"
