@@ -239,6 +239,26 @@ document.addEventListener('keydown', (event) => {
 });
 
 /********************************************************************/
+/**Focus trap de la modale**/
+
+modal.addEventListener('keydown', (event) => {
+  if (event.key !== 'Tab') return;
+  const focusables = modal.querySelectorAll(focusableSelector);
+  if (focusables.length === 0) return;
+
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+});
+
+/********************************************************************/
 /**Gestion de la fermeture de l'overlay**/
 modal.addEventListener('click', (event) => {
   if (event.target === modal) {
